@@ -44,8 +44,8 @@ I create immersive games using <b>Unity</b> and <b>C#</b>. From gameplay program
 ### Development
 ![Git](https://skillicons.dev/icons?i=git,github,vscode)
 
-### AI Tools
-- 🤖 Claude Code
-- 🚀 AntiGravity IDE
-- 🔗 MCP (Model Context Protocol)
-- 💡 AI-assisted Unity Workflow
+### 🤖 AI Development Tools
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-181818?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-blue?style=for-the-badge)
+![AntiGravity IDE](https://img.shields.io/badge/AntiGravity_IDE-AI_Development-purple?style=for-the-badge)
